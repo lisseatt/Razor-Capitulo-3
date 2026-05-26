@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Razor3_19881837/1.0.0": {
+        "runtime": {
+          "Razor3_19881837.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Razor3_19881837/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
